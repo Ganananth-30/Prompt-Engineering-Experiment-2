@@ -188,17 +188,11 @@ quick technical summarization.
 
 The table below provides a structured, criterion-by-criterion comparison of all three tools. Star ratings
 reflect the qualitative assessments made during the experiment.
-Criterion ChatGPT Gemini Claude
-Accuracy ★★★★★ Excellent ★★★★☆ Good ★★★★☆ Good
-Clarity ★★★★★ Excellent ★★★☆☆ Moderate ★★★★★ Excellent
-AI Tool Comparison Report — Prompt Engineering
-Criterion ChatGPT Gemini Claude
-Completeness ★★★★★ Excellent ★★★★☆ Good ★★★☆☆ Moderate
-Naturalness ★★★★☆ Good ★★★☆☆ Moderate ★★★★★ Excellent
-Ethics Focus ★★★☆☆ Moderate ★★★☆☆ Moderate ★★★★★ Excellent
-Speed / Brevity ★★★★☆ Good ★★★★★ Excellent ★★★★☆ Good
-Overall Score 9.2 / 10 7.8 / 10 8.5 / 10
-ChatGPT scores highest overall at 9.2/10, followed by Claude at 8.5/10 and Gemini at 7.8/10.
+<img width="1038" height="194" alt="image" src="https://github.com/user-attachments/assets/2ca3f6d9-5e4b-4b1b-8da1-151eea61c05a" />
+
+<img width="1021" height="313" alt="image" src="https://github.com/user-attachments/assets/49dce7a1-38e5-4f8b-9d08-7b4045fa8754" />
+
+
 However, these numbers do not tell the full story — Claude’s perfect score on Naturalness and Ethics
 Focus makes it the superior choice in many real-world contexts.
 
